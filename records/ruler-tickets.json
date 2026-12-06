@@ -1,0 +1,230 @@
+{
+  "producedBy": "original dark-free classic bench (seven positive Fine gates), mirrored by a b=0 Ambient seal",
+  "provenance": {
+    "classicSealId": "BB-CEDA2001",
+    "ambientSealId": "AM-CEDA2001",
+    "cellsEqual": true,
+    "walshEqual": true
+  },
+  "seal": {
+    "id": "BB-CEDA2001",
+    "plate": "Cedar",
+    "serial": "CD-33",
+    "total": 11,
+    "cells": [
+      0,
+      0,
+      0,
+      3,
+      3,
+      1,
+      2,
+      2
+    ],
+    "walshCoefficients": [
+      11,
+      -1,
+      -3,
+      5,
+      -5,
+      -5,
+      -3,
+      1
+    ]
+  },
+  "physicalChecks": {
+    "Clear": {
+      "station": "Clear",
+      "serial": "BX-201",
+      "sourceSeal": "AM-CEDA2001",
+      "geometry": "local i -> original i",
+      "verdict": "Accepted",
+      "ownFullCloseDark": 2,
+      "masks": [
+        {
+          "row": 4,
+          "geometryXor": 0,
+          "sourceIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "localRawFine": [
+            5,
+            10
+          ],
+          "stationDark": 2,
+          "localCorrected": [
+            3,
+            8
+          ],
+          "sealExpected": {
+            "positive": 3,
+            "negative": 8,
+            "difference": -5
+          },
+          "signedDifference": -5,
+          "status": "Match"
+        },
+        {
+          "row": 3,
+          "geometryXor": 0,
+          "sourceIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "localRawFine": [
+            10,
+            5
+          ],
+          "stationDark": 2,
+          "localCorrected": [
+            8,
+            3
+          ],
+          "sealExpected": {
+            "positive": 8,
+            "negative": 3,
+            "difference": 5
+          },
+          "signedDifference": 5,
+          "status": "Match"
+        }
+      ]
+    },
+    "Shift": {
+      "station": "Shift",
+      "serial": "BX-247",
+      "sourceSeal": "AM-CEDA2001",
+      "geometry": "local i -> original i xor 1",
+      "verdict": "Rejected",
+      "ownFullCloseDark": 1,
+      "masks": [
+        {
+          "row": 4,
+          "geometryXor": 1,
+          "sourceIndices": [
+            1,
+            0,
+            3,
+            2,
+            5,
+            4,
+            7,
+            6
+          ],
+          "localRawFine": [
+            4,
+            9
+          ],
+          "stationDark": 1,
+          "localCorrected": [
+            3,
+            8
+          ],
+          "sealExpected": {
+            "positive": 3,
+            "negative": 8,
+            "difference": -5
+          },
+          "signedDifference": -5,
+          "status": "Match"
+        },
+        {
+          "row": 3,
+          "geometryXor": 1,
+          "sourceIndices": [
+            1,
+            0,
+            3,
+            2,
+            5,
+            4,
+            7,
+            6
+          ],
+          "localRawFine": [
+            4,
+            9
+          ],
+          "stationDark": 1,
+          "localCorrected": [
+            3,
+            8
+          ],
+          "sealExpected": {
+            "positive": 8,
+            "negative": 3,
+            "difference": 5
+          },
+          "signedDifference": -5,
+          "status": "Mismatch"
+        }
+      ]
+    },
+    "Cover": {
+      "station": "Cover",
+      "serial": "BX-293",
+      "sourceSeal": "AM-CEDA2001",
+      "geometry": "local i -> original i",
+      "verdict": "Pending mask",
+      "ownFullCloseDark": 2,
+      "masks": [
+        {
+          "row": 4,
+          "geometryXor": 0,
+          "sourceIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "localRawFine": [
+            5,
+            10
+          ],
+          "stationDark": 2,
+          "localCorrected": [
+            3,
+            8
+          ],
+          "sealExpected": {
+            "positive": 3,
+            "negative": 8,
+            "difference": -5
+          },
+          "signedDifference": -5,
+          "status": "Match"
+        },
+        {
+          "intendedRow": 3,
+          "status": "Unread",
+          "reason": "second mask physically covered · no local actual read · awaiting a real mask",
+          "sealExpectation": {
+            "positive": 8,
+            "negative": 3,
+            "difference": 5
+          },
+          "localRaw": null,
+          "localCorrected": null
+        }
+      ]
+    }
+  },
+  "rule": "Corrected value (raw minus this station full-close dark) equals the exact seal signed bucket; Cover r3 has no local raw read and stays pending."
+}

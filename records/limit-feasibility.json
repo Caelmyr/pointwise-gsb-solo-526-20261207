@@ -1,0 +1,63 @@
+{
+  "sourceArchive": "records/ambient-cedar-prefix.json",
+  "jointCandidatesAtPrefix": 6192,
+  "trials": [
+    {
+      "extraTicks": 3,
+      "worstRemainingCap": 130,
+      "exactWorstRemaining": 379,
+      "firstAdaptiveGate": "1− Quick",
+      "capSatisfied": false,
+      "ordersMeetingBothLimits": []
+    },
+    {
+      "extraTicks": 4,
+      "worstRemainingCap": 130,
+      "exactWorstRemaining": 130,
+      "firstAdaptiveGate": "1− Quick",
+      "capSatisfied": true,
+      "ordersMeetingBothLimits": [
+        {
+          "ticks": 4,
+          "worst": 130
+        }
+      ]
+    },
+    {
+      "extraTicks": 3,
+      "worstRemainingCap": 400,
+      "exactWorstRemaining": 379,
+      "firstAdaptiveGate": "1− Quick",
+      "capSatisfied": true,
+      "ordersMeetingBothLimits": [
+        {
+          "ticks": 3,
+          "worst": 379
+        }
+      ]
+    },
+    {
+      "extraTicks": 4,
+      "worstRemainingCap": 400,
+      "exactWorstRemaining": 130,
+      "firstAdaptiveGate": "1− Quick",
+      "capSatisfied": true,
+      "ordersMeetingBothLimits": [
+        {
+          "ticks": 3,
+          "worst": 379
+        },
+        {
+          "ticks": 4,
+          "worst": 130
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "threeTicksAnd130": "IMPOSSIBLE: the exact 3-tick worst case is 379 > 130; the original prefix is preserved and the limit cannot be met.",
+    "threeTicksAnd400": "POSSIBLE: 379 <= 400 (fewer exposures, looser worst case).",
+    "fourTicksAnd130": "POSSIBLE: the exact 4-tick worst case is 130 <= 130 (one more exposure, tightest worst case).",
+    "tradeoff": "Fewer exposures versus a lower worst case is a genuine Pareto choice; both branches are executable and listed in the work orders."
+  }
+}

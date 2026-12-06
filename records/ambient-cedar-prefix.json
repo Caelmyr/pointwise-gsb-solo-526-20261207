@@ -1,0 +1,97 @@
+{
+  "version": "bucket-bench-ambient-1",
+  "state": {
+    "id": "AM-CEDA2001",
+    "head": "Ambient",
+    "plate": "Cedar",
+    "fittedDark": 2,
+    "total": 11,
+    "reads": [
+      {
+        "kind": "mask",
+        "row": 2,
+        "side": 1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 3
+      }
+    ],
+    "policy": null,
+    "seal": null,
+    "receiver": null,
+    "history": [],
+    "actions": [
+      {
+        "type": "light"
+      },
+      {
+        "type": "expose",
+        "gate": "2+ Quick"
+      }
+    ]
+  },
+  "checksum": "9b0adeae",
+  "summary": {
+    "head": "Ambient",
+    "plate": "Cedar",
+    "fittedDarkHidden": 2,
+    "fullLightTotal": 11,
+    "exposures": [
+      {
+        "gate": "2+ Quick",
+        "code": 3,
+        "ticks": 1
+      }
+    ],
+    "jointCandidateCount": 6192,
+    "ranges": {
+      "cells": [
+        {
+          "i": 0,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 1,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 2,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 3,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 4,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 5,
+          "minimum": 0,
+          "maximum": 2
+        },
+        {
+          "i": 6,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 7,
+          "minimum": 0,
+          "maximum": 2
+        }
+      ],
+      "dark": {
+        "minimum": 0,
+        "maximum": 2
+      }
+    },
+    "note": "Quick code 3 is an actual masked reading; the full-light table 11 is independent and dark-free."
+  }
+}

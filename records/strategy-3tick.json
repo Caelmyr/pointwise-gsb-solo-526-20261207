@@ -1,0 +1,153 @@
+{
+  "version": "bucket-bench-ambient-1",
+  "state": {
+    "id": "AM-CEDA2001",
+    "head": "Ambient",
+    "plate": "Cedar",
+    "fittedDark": 2,
+    "total": 11,
+    "reads": [
+      {
+        "kind": "mask",
+        "row": 2,
+        "side": 1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 3
+      },
+      {
+        "kind": "mask",
+        "row": 1,
+        "side": -1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 4
+      },
+      {
+        "kind": "mask",
+        "row": 6,
+        "side": -1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 4
+      },
+      {
+        "kind": "mask",
+        "row": 3,
+        "side": -1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 2
+      }
+    ],
+    "policy": null,
+    "seal": null,
+    "receiver": null,
+    "history": [],
+    "actions": [
+      {
+        "type": "light"
+      },
+      {
+        "type": "expose",
+        "gate": "2+ Quick"
+      },
+      {
+        "type": "expose",
+        "gate": "1− Quick"
+      },
+      {
+        "type": "expose",
+        "gate": "6− Quick"
+      },
+      {
+        "type": "expose",
+        "gate": "3− Quick"
+      }
+    ]
+  },
+  "checksum": "56c6b8da",
+  "walk": {
+    "budgetTicks": 3,
+    "kind": "full 3-tick adaptive walk",
+    "ticksUsed": 3,
+    "trace": [
+      {
+        "step": 1,
+        "gate": "1− Quick",
+        "ticks": 1,
+        "actualCode": 4,
+        "candidatesBefore": 6192,
+        "candidatesAfter": 1252,
+        "policyWorstForThisCode": 219
+      },
+      {
+        "step": 2,
+        "gate": "6− Quick",
+        "ticks": 1,
+        "actualCode": 4,
+        "candidatesBefore": 1252,
+        "candidatesAfter": 488,
+        "policyWorstForThisCode": 218
+      },
+      {
+        "step": 3,
+        "gate": "3− Quick",
+        "ticks": 1,
+        "actualCode": 2,
+        "candidatesBefore": 488,
+        "candidatesAfter": 70,
+        "policyWorstForThisCode": 70
+      }
+    ],
+    "jointCandidateCount": 70,
+    "ranges": {
+      "cells": [
+        {
+          "i": 0,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 1,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 2,
+          "minimum": 0,
+          "maximum": 2
+        },
+        {
+          "i": 3,
+          "minimum": 2,
+          "maximum": 3
+        },
+        {
+          "i": 4,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 5,
+          "minimum": 0,
+          "maximum": 2
+        },
+        {
+          "i": 6,
+          "minimum": 0,
+          "maximum": 2
+        },
+        {
+          "i": 7,
+          "minimum": 1,
+          "maximum": 2
+        }
+      ],
+      "dark": {
+        "minimum": 0,
+        "maximum": 2
+      }
+    }
+  }
+}

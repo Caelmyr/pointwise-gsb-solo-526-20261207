@@ -1,0 +1,3228 @@
+{
+  "sourceArchive": "records/ambient-cedar-prefix.json",
+  "prefix": {
+    "total": 11,
+    "reads": [
+      {
+        "kind": "mask",
+        "row": 2,
+        "side": 1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 3
+      }
+    ],
+    "jointCandidateCount": 6192,
+    "ranges": {
+      "cells": [
+        {
+          "i": 0,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 1,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 2,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 3,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 4,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 5,
+          "minimum": 0,
+          "maximum": 2
+        },
+        {
+          "i": 6,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 7,
+          "minimum": 0,
+          "maximum": 2
+        }
+      ],
+      "dark": {
+        "minimum": 0,
+        "maximum": 2
+      }
+    }
+  },
+  "budgetTicks": 4,
+  "worstRemaining": 130,
+  "computedMillis": 25846,
+  "definition": "Worst value = maximum number of complete joint (8 cells, b) candidates that can remain when the time cap is reached, minimaxing over every actually possible code and every chosen continuation. Unshot gates are never counted as evidence.",
+  "workOrder": {
+    "ticks": 4,
+    "jointCandidates": 6192,
+    "worstRemaining": 130,
+    "nextGate": "1− Quick",
+    "branches": [
+      {
+        "actualCode": 0,
+        "survivors": 26,
+        "ticksLeft": 3,
+        "worstIfTimeRunsOut": 5,
+        "nextGate": "4+ Quick",
+        "continue": {
+          "ticks": 3,
+          "jointCandidates": 26,
+          "worstRemaining": 5,
+          "nextGate": "4+ Quick",
+          "branches": [
+            {
+              "actualCode": 2,
+              "survivors": 11,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 4,
+              "nextGate": "3− Fine",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 11,
+                "worstRemaining": 4,
+                "nextGate": "3− Fine",
+                "branches": [
+                  {
+                    "actualCode": 4,
+                    "survivors": 3,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 3,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 5,
+                    "survivors": 4,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 6,
+                    "survivors": 4,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": null
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 3,
+              "survivors": 15,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 5,
+              "nextGate": "5− Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 15,
+                "worstRemaining": 5,
+                "nextGate": "5− Quick",
+                "branches": [
+                  {
+                    "actualCode": 2,
+                    "survivors": 7,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 5,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 7,
+                      "worstRemaining": 5,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 5,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 5,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 8,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": "0# Dark",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 8,
+                      "worstRemaining": 4,
+                      "nextGate": "0# Dark",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "actualCode": 1,
+        "survivors": 474,
+        "ticksLeft": 3,
+        "worstIfTimeRunsOut": 44,
+        "nextGate": "4+ Quick",
+        "continue": {
+          "ticks": 3,
+          "jointCandidates": 474,
+          "worstRemaining": 44,
+          "nextGate": "4+ Quick",
+          "branches": [
+            {
+              "actualCode": 1,
+              "survivors": 23,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 6,
+              "nextGate": "3− Fine",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 23,
+                "worstRemaining": 6,
+                "nextGate": "3− Fine",
+                "branches": [
+                  {
+                    "actualCode": 3,
+                    "survivors": 2,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 2,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 6,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 6,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 5,
+                    "survivors": 6,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 6,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 6,
+                    "survivors": 6,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 6,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 7,
+                    "survivors": 2,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 2,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 8,
+                    "survivors": 1,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 1,
+                    "nextGate": null
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 2,
+              "survivors": 155,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 28,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 155,
+                "worstRemaining": 28,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 18,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 8,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 18,
+                      "worstRemaining": 8,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 7,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 7,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 64,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 28,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 64,
+                      "worstRemaining": 28,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 22,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 22,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 6,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 6,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 66,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 26,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 66,
+                      "worstRemaining": 26,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 26,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 26,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 26,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 26,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 12,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 12,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 7,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 7,
+                      "worstRemaining": 4,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 3,
+              "survivors": 227,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 44,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 227,
+                "worstRemaining": 44,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 12,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 12,
+                      "worstRemaining": 4,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 72,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 28,
+                    "nextGate": "7− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 72,
+                      "worstRemaining": 28,
+                      "nextGate": "7− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 14,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 14,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 103,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 44,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 103,
+                      "worstRemaining": 44,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 34,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 34,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 44,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 44,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 17,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 17,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 40,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 16,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 40,
+                      "worstRemaining": 16,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 14,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 14,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 16,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 16,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 9,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 9,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 4,
+              "survivors": 69,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 11,
+              "nextGate": "7+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 69,
+                "worstRemaining": 11,
+                "nextGate": "7+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 3,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 2,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 3,
+                      "worstRemaining": 2,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 24,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 10,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 24,
+                      "worstRemaining": 10,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 9,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 9,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 3,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 3,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 30,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 11,
+                    "nextGate": "3+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 30,
+                      "worstRemaining": 11,
+                      "nextGate": "3+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 11,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 11,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 9,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 9,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 12,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 7,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 12,
+                      "worstRemaining": 7,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 7,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 7,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "actualCode": 2,
+        "survivors": 1920,
+        "ticksLeft": 3,
+        "worstIfTimeRunsOut": 108,
+        "nextGate": "4− Quick",
+        "continue": {
+          "ticks": 3,
+          "jointCandidates": 1920,
+          "worstRemaining": 108,
+          "nextGate": "4− Quick",
+          "branches": [
+            {
+              "actualCode": 0,
+              "survivors": 11,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 4,
+              "nextGate": "6− Fine",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 11,
+                "worstRemaining": 4,
+                "nextGate": "6− Fine",
+                "branches": [
+                  {
+                    "actualCode": 4,
+                    "survivors": 3,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 3,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 5,
+                    "survivors": 4,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 6,
+                    "survivors": 4,
+                    "ticksLeft": 0,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": null
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 1,
+              "survivors": 164,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 28,
+              "nextGate": "5− Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 164,
+                "worstRemaining": 28,
+                "nextGate": "5− Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 16,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 7,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 16,
+                      "worstRemaining": 7,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 7,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 7,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 7,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 7,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 64,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 28,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 64,
+                      "worstRemaining": 28,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 22,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 22,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 6,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 6,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 72,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 28,
+                    "nextGate": "3+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 72,
+                      "worstRemaining": 28,
+                      "nextGate": "3+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 14,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 14,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 12,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 12,
+                      "worstRemaining": 4,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 2,
+              "survivors": 610,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 76,
+              "nextGate": "3− Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 610,
+                "worstRemaining": 76,
+                "nextGate": "3− Quick",
+                "branches": [
+                  {
+                    "actualCode": 0,
+                    "survivors": 7,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 5,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 7,
+                      "worstRemaining": 5,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 5,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 5,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 1,
+                    "survivors": 61,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 28,
+                    "nextGate": "7− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 61,
+                      "worstRemaining": 28,
+                      "nextGate": "7− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 23,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 23,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 190,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 70,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 190,
+                      "worstRemaining": 70,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 16,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 16,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 49,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 49,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 70,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 70,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 54,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 54,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 230,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 76,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 230,
+                      "worstRemaining": 76,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 6,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 6,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 30,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 30,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 70,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 70,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 76,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 76,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 48,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 48,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 122,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 51,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 122,
+                      "worstRemaining": 51,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 9,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 9,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 35,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 35,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 51,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 51,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 27,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 27,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 3,
+              "survivors": 753,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 108,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 753,
+                "worstRemaining": 108,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 0,
+                    "survivors": 7,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 5,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 7,
+                      "worstRemaining": 5,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 5,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 5,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 1,
+                    "survivors": 76,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 32,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 76,
+                      "worstRemaining": 32,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 32,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 32,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 26,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 26,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 230,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 80,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 230,
+                      "worstRemaining": 80,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 22,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 22,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 72,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 72,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 80,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 80,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 55,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 55,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 276,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 108,
+                    "nextGate": "6+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 276,
+                      "worstRemaining": 108,
+                      "nextGate": "6+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 20,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 20,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 70,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 70,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 108,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 108,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 78,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 78,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 164,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 66,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 164,
+                      "worstRemaining": 66,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 4,
+              "survivors": 382,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 66,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 382,
+                "worstRemaining": 66,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 24,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 10,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 24,
+                      "worstRemaining": 10,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 3,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 3,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 112,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 45,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 112,
+                      "worstRemaining": 45,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 3,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 3,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 33,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 33,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 45,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 45,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 31,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 31,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 164,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 66,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 164,
+                      "worstRemaining": 66,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 82,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 36,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 82,
+                      "worstRemaining": 36,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 14,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 14,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 32,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 32,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 36,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 36,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "actualCode": 3,
+        "survivors": 2520,
+        "ticksLeft": 3,
+        "worstIfTimeRunsOut": 130,
+        "nextGate": "4− Quick",
+        "continue": {
+          "ticks": 3,
+          "jointCandidates": 2520,
+          "worstRemaining": 130,
+          "nextGate": "4− Quick",
+          "branches": [
+            {
+              "actualCode": 0,
+              "survivors": 15,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 5,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 15,
+                "worstRemaining": 5,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 2,
+                    "survivors": 7,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 5,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 7,
+                      "worstRemaining": 5,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 5,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 5,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 8,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 4,
+                    "nextGate": "0# Dark",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 8,
+                      "worstRemaining": 4,
+                      "nextGate": "0# Dark",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 1,
+              "survivors": 218,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 44,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 218,
+                "worstRemaining": 44,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 18,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 8,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 18,
+                      "worstRemaining": 8,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 7,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 7,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 76,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 32,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 76,
+                      "worstRemaining": 32,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 32,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 32,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 26,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 26,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 90,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 44,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 90,
+                      "worstRemaining": 44,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 44,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 44,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 16,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 16,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 34,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 12,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 34,
+                      "worstRemaining": 12,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 12,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 12,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 11,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 11,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 2,
+              "survivors": 753,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 108,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 753,
+                "worstRemaining": 108,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 0,
+                    "survivors": 7,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 5,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 7,
+                      "worstRemaining": 5,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 5,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 5,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 1,
+                    "survivors": 76,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 32,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 76,
+                      "worstRemaining": 32,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 32,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 32,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 26,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 26,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 230,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 80,
+                    "nextGate": "6− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 230,
+                      "worstRemaining": 80,
+                      "nextGate": "6− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 22,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 22,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 72,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 72,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 80,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 80,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 55,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 55,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 276,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 108,
+                    "nextGate": "3+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 276,
+                      "worstRemaining": 108,
+                      "nextGate": "3+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 20,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 20,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 70,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 70,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 108,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 108,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 78,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 78,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 164,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 66,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 164,
+                      "worstRemaining": 66,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 3,
+              "survivors": 984,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 130,
+              "nextGate": "3+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 984,
+                "worstRemaining": 130,
+                "nextGate": "3+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 0,
+                    "survivors": 1,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 1,
+                    "nextGate": null
+                  },
+                  {
+                    "actualCode": 1,
+                    "survivors": 50,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 22,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 50,
+                      "worstRemaining": 22,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 6,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 6,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 20,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 20,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 22,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 22,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 222,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 88,
+                    "nextGate": "7− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 222,
+                      "worstRemaining": 88,
+                      "nextGate": "7− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 43,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 43,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 88,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 88,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 87,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 87,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 379,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 128,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 379,
+                      "worstRemaining": 128,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 6,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 6,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 46,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 46,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 108,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 108,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 128,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 128,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 91,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 91,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 332,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 130,
+                    "nextGate": "6+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 332,
+                      "worstRemaining": 130,
+                      "nextGate": "6+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 20,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 20,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 91,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 91,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 130,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 130,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 91,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 91,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 4,
+              "survivors": 550,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 91,
+              "nextGate": "3+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 550,
+                "worstRemaining": 91,
+                "nextGate": "3+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 6,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 2,
+                    "nextGate": "0# Dark",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 6,
+                      "worstRemaining": 2,
+                      "nextGate": "0# Dark",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 86,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 34,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 86,
+                      "worstRemaining": 34,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 6,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 6,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 27,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 27,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 34,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 34,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 19,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 19,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 247,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 91,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 247,
+                      "worstRemaining": 91,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 19,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 19,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 67,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 67,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 91,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 91,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 70,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 70,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 211,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 91,
+                    "nextGate": "6+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 211,
+                      "worstRemaining": 91,
+                      "nextGate": "6+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 45,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 45,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 91,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 91,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 71,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 71,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "actualCode": 4,
+        "survivors": 1252,
+        "ticksLeft": 3,
+        "worstIfTimeRunsOut": 91,
+        "nextGate": "4− Quick",
+        "continue": {
+          "ticks": 3,
+          "jointCandidates": 1252,
+          "worstRemaining": 91,
+          "nextGate": "4− Quick",
+          "branches": [
+            {
+              "actualCode": 1,
+              "survivors": 62,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 11,
+              "nextGate": "3− Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 62,
+                "worstRemaining": 11,
+                "nextGate": "3− Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 3,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 2,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 3,
+                      "worstRemaining": 2,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 19,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 10,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 19,
+                      "worstRemaining": 10,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 9,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 9,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 24,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 11,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 24,
+                      "worstRemaining": 11,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 11,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 11,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 11,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 11,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 16,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 8,
+                    "nextGate": "0# Dark",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 16,
+                      "worstRemaining": 8,
+                      "nextGate": "0# Dark",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 8,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 8,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 2,
+              "survivors": 382,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 66,
+              "nextGate": "5+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 382,
+                "worstRemaining": 66,
+                "nextGate": "5+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 24,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 10,
+                    "nextGate": "7+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 24,
+                      "worstRemaining": 10,
+                      "nextGate": "7+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 10,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 10,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 3,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 3,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 112,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 45,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 112,
+                      "worstRemaining": 45,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 3,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 3,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 33,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 33,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 45,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 45,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 31,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 31,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 164,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 66,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 164,
+                      "worstRemaining": 66,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 28,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 28,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 66,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 66,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 82,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 36,
+                    "nextGate": "3− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 82,
+                      "worstRemaining": 36,
+                      "nextGate": "3− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 14,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 14,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 32,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 32,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 36,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 36,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 3,
+              "survivors": 550,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 91,
+              "nextGate": "6+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 550,
+                "worstRemaining": 91,
+                "nextGate": "6+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 6,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 2,
+                    "nextGate": "0# Dark",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 6,
+                      "worstRemaining": 2,
+                      "nextGate": "0# Dark",
+                      "branches": [
+                        {
+                          "actualCode": 0,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 86,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 34,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 86,
+                      "worstRemaining": 34,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 6,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 6,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 27,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 27,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 34,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 34,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 19,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 19,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 247,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 91,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 247,
+                      "worstRemaining": 91,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 19,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 19,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 67,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 67,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 91,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 91,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 70,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 70,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 211,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 91,
+                    "nextGate": "3+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 211,
+                      "worstRemaining": 91,
+                      "nextGate": "3+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 4,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 4,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 45,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 45,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 91,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 91,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 71,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 71,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "actualCode": 4,
+              "survivors": 258,
+              "ticksLeft": 2,
+              "worstIfTimeRunsOut": 57,
+              "nextGate": "3+ Quick",
+              "continue": {
+                "ticks": 2,
+                "jointCandidates": 258,
+                "worstRemaining": 57,
+                "nextGate": "3+ Quick",
+                "branches": [
+                  {
+                    "actualCode": 1,
+                    "survivors": 2,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 1,
+                    "nextGate": "0# Dark",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 2,
+                      "worstRemaining": 1,
+                      "nextGate": "0# Dark",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 1,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 1,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 2,
+                    "survivors": 38,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 18,
+                    "nextGate": "7− Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 38,
+                      "worstRemaining": 18,
+                      "nextGate": "7− Quick",
+                      "branches": [
+                        {
+                          "actualCode": 2,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 18,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 18,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 18,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 18,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 3,
+                    "survivors": 95,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 45,
+                    "nextGate": "5+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 95,
+                      "worstRemaining": 45,
+                      "nextGate": "5+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 34,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 34,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 45,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 45,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 14,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 14,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "actualCode": 4,
+                    "survivors": 123,
+                    "ticksLeft": 1,
+                    "worstIfTimeRunsOut": 57,
+                    "nextGate": "6+ Quick",
+                    "continue": {
+                      "ticks": 1,
+                      "jointCandidates": 123,
+                      "worstRemaining": 57,
+                      "nextGate": "6+ Quick",
+                      "branches": [
+                        {
+                          "actualCode": 1,
+                          "survivors": 2,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 2,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 2,
+                          "survivors": 33,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 33,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 3,
+                          "survivors": 57,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 57,
+                          "nextGate": null
+                        },
+                        {
+                          "actualCode": 4,
+                          "survivors": 31,
+                          "ticksLeft": 0,
+                          "worstIfTimeRunsOut": 31,
+                          "nextGate": null
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

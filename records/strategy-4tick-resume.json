@@ -1,0 +1,116 @@
+{
+  "version": "bucket-bench-ambient-1",
+  "state": {
+    "id": "AM-CEDA2001",
+    "head": "Ambient",
+    "plate": "Cedar",
+    "fittedDark": 2,
+    "total": 11,
+    "reads": [
+      {
+        "kind": "mask",
+        "row": 2,
+        "side": 1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 3
+      },
+      {
+        "kind": "mask",
+        "row": 1,
+        "side": -1,
+        "mode": "Quick",
+        "cost": 1,
+        "code": 4
+      }
+    ],
+    "policy": null,
+    "seal": null,
+    "receiver": null,
+    "history": [],
+    "actions": [
+      {
+        "type": "light"
+      },
+      {
+        "type": "expose",
+        "gate": "2+ Quick"
+      },
+      {
+        "type": "expose",
+        "gate": "1− Quick"
+      }
+    ]
+  },
+  "checksum": "0f9817de",
+  "walk": {
+    "budgetTicks": 4,
+    "kind": "resume after first new gate · open on an independent phone",
+    "ticksUsed": 1,
+    "trace": [
+      {
+        "step": 1,
+        "gate": "1− Quick",
+        "ticks": 1,
+        "actualCode": 4,
+        "candidatesBefore": 6192,
+        "candidatesAfter": 1252,
+        "policyWorstForThisCode": 91
+      }
+    ],
+    "jointCandidateCount": 1252,
+    "ranges": {
+      "cells": [
+        {
+          "i": 0,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 1,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 2,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 3,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 4,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 5,
+          "minimum": 0,
+          "maximum": 2
+        },
+        {
+          "i": 6,
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "i": 7,
+          "minimum": 0,
+          "maximum": 2
+        }
+      ],
+      "dark": {
+        "minimum": 0,
+        "maximum": 2
+      }
+    }
+  },
+  "resume": {
+    "remainingTicks": 3,
+    "threshold": 130,
+    "instruction": "Open this ordinary JSON in ambient.html on any phone; continue exposing the advised gates."
+  }
+}
